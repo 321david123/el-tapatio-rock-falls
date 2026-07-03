@@ -139,10 +139,10 @@
 
   /* ---------- Build reviews (real guest sentiment) ---------- */
   const REVIEWS = [
-    { stars: 5, quote: 'Burrito grande ain\'t no joke!', author: 'Local guest', source: 'Rock Falls' },
-    { stars: 5, quote: 'The tacos al pastor are bursting with flavor, and the homemade salsas add a delightful kick.', author: 'Sauk Valley diner', source: 'Review' },
-    { stars: 5, quote: 'Outstanding portions and drinks — the margaritas last throughout the meal.', author: 'Returning regular', source: 'Review' },
-    { stars: 4, quote: 'A must-visit for real Mexican food. Warm, welcoming, and always generous.', author: 'Rock Falls local', source: 'Review' },
+    { quote: 'Burrito grande ain\'t no joke!', author: 'Local guest', source: 'Rock Falls' },
+    { quote: 'The tacos al pastor are bursting with flavor, and the homemade salsas add a delightful kick.', author: 'Sauk Valley diner', source: 'From our reviews' },
+    { quote: 'Outstanding portions and drinks — the margaritas last throughout the meal.', author: 'Returning regular', source: 'From our reviews' },
+    { quote: 'A must-visit for real Mexican food. Warm, welcoming, and always generous.', author: 'Rock Falls local', source: 'From our reviews' },
   ];
   const revWrap = document.getElementById('reviewsWrapper');
   if (revWrap) {
@@ -151,7 +151,6 @@
       slide.className = 'swiper-slide';
       slide.innerHTML = `
         <blockquote class="review">
-          <div class="review__stars" aria-label="${r.stars} out of 5 stars">${'★'.repeat(r.stars)}${'☆'.repeat(5 - r.stars)}</div>
           <p class="review__quote">${r.quote}</p>
           <footer><div class="review__author">${r.author}</div><div class="review__source">${r.source}</div></footer>
         </blockquote>`;
